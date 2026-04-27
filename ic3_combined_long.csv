@@ -1,0 +1,163 @@
+year,category,complaints,ai_classification,period,losses_usd,loss_per_complaint
+2020,Advanced Fee,13020.0,AI-neutral,pre-shock,83215405.0,6391.352150537635
+2021,Advanced Fee,11034.0,AI-neutral,pre-shock,98694137.0,8944.54748957767
+2022,Advanced Fee,11264.0,AI-neutral,pre-shock,104325444.0,9261.846946022728
+2023,Advanced Fee,8045.0,AI-neutral,post-shock,134516577.0,16720.51920447483
+2024,Advanced Fee,7097.0,AI-neutral,post-shock,102074512.0,14382.769057348176
+2025,Advanced Fee,7762.0,AI-neutral,post-shock,155910852.0,20086.42772481319
+2020,BEC,19369.0,AI-susceptible,pre-shock,1866642107.0,96372.66286333832
+2021,BEC,19954.0,AI-susceptible,pre-shock,2395953296.0,120073.83461962514
+2022,BEC,21832.0,AI-susceptible,pre-shock,2742354049.0,125611.67318614878
+2023,BEC,21489.0,AI-susceptible,post-shock,2946830270.0,137132.03359858532
+2024,BEC,21442.0,AI-susceptible,post-shock,2770151146.0,129192.75935080682
+2025,BEC,24768.0,AI-susceptible,post-shock,3046598558.0,123005.43273578811
+2020,Botnet,,Ambiguous,pre-shock,,
+2021,Botnet,,Ambiguous,pre-shock,,
+2022,Botnet,568.0,Ambiguous,pre-shock,17099378.0,30104.538732394365
+2023,Botnet,540.0,Ambiguous,post-shock,22422708.0,41523.53333333333
+2024,Botnet,587.0,Ambiguous,post-shock,8860202.0,15094.040885860306
+2025,Botnet,715.0,Ambiguous,post-shock,13859049.0,19383.285314685316
+2020,Confidence/Romance,23751.0,AI-susceptible,pre-shock,600249821.0,25272.61256368153
+2021,Confidence/Romance,24299.0,AI-susceptible,pre-shock,956039739.0,39344.818264126094
+2022,Confidence/Romance,19021.0,AI-susceptible,pre-shock,735882192.0,38687.88139424846
+2023,Confidence/Romance,17823.0,AI-susceptible,post-shock,652544805.0,36612.51220333277
+2024,Confidence/Romance,17910.0,AI-susceptible,post-shock,672009052.0,37521.443439419316
+2025,Confidence/Romance,23159.0,AI-susceptible,post-shock,929287469.0,40126.40740101041
+2020,Credit Card/Check Fraud,17614.0,AI-neutral,pre-shock,129820792.0,7370.318610196435
+2021,Credit Card/Check Fraud,16750.0,AI-neutral,pre-shock,172998385.0,10328.261791044775
+2022,Credit Card/Check Fraud,22985.0,AI-neutral,pre-shock,264148905.0,11492.229932564716
+2023,Credit Card/Check Fraud,13718.0,AI-neutral,post-shock,173627614.0,12656.91893862079
+2024,Credit Card/Check Fraud,12876.0,AI-neutral,post-shock,199889841.0,15524.218779123952
+2025,Credit Card/Check Fraud,18774.0,AI-neutral,post-shock,282670235.0,15056.473580483647
+2020,Crimes Against Children,3202.0,Ambiguous,pre-shock,660044.0,206.13491567770143
+2021,Crimes Against Children,2167.0,Ambiguous,pre-shock,198950.0,91.80895246885095
+2022,Crimes Against Children,2587.0,Ambiguous,pre-shock,577464.0,223.21762659451102
+2023,Crimes Against Children,2361.0,Ambiguous,post-shock,2031485.0,860.434138077086
+2024,Crimes Against Children,4472.0,Ambiguous,post-shock,519424.0,116.15026833631485
+2025,Crimes Against Children,,Ambiguous,post-shock,,
+2020,Data Breach,2794.0,Ambiguous,pre-shock,128916648.0,46140.53256979241
+2021,Data Breach,1287.0,Ambiguous,pre-shock,151568225.0,117768.6285936286
+2022,Data Breach,2795.0,Ambiguous,pre-shock,459321859.0,164336.97996422183
+2023,Data Breach,3727.0,Ambiguous,post-shock,534397222.0,143385.35605044273
+2024,Data Breach,3204.0,Ambiguous,post-shock,364855818.0,113875.09925093633
+2025,Data Breach,3963.0,Ambiguous,post-shock,435240992.0,109826.13979308604
+2020,Employment,16879.0,AI-susceptible,pre-shock,62314015.0,3691.8072753125184
+2021,Employment,15253.0,AI-susceptible,pre-shock,47231023.0,3096.50711335475
+2022,Employment,14946.0,AI-susceptible,pre-shock,52204269.0,3492.8588920112406
+2023,Employment,15443.0,AI-susceptible,post-shock,70234079.0,4547.955643333549
+2024,Employment,20044.0,AI-susceptible,post-shock,264223271.0,13182.162791857912
+2025,Employment,24688.0,AI-susceptible,post-shock,362934762.0,14700.85717757615
+2020,Extortion,76741.0,Ambiguous,pre-shock,70935939.0,924.3551556534317
+2021,Extortion,39360.0,Ambiguous,pre-shock,60577741.0,1539.0686229674798
+2022,Extortion,39416.0,Ambiguous,pre-shock,54335128.0,1378.5043637101685
+2023,Extortion,48223.0,Ambiguous,post-shock,74821835.0,1551.5798477904734
+2024,Extortion,86415.0,Ambiguous,post-shock,143185736.0,1656.954649077128
+2025,Extortion,89129.0,Ambiguous,post-shock,122499133.0,1374.4026411156863
+2020,Government Impersonation,12827.0,AI-susceptible,pre-shock,109938030.0,8570.829500272863
+2021,Government Impersonation,11335.0,AI-susceptible,pre-shock,142643253.0,12584.318747243053
+2022,Government Impersonation,11554.0,AI-susceptible,pre-shock,240553091.0,20819.89709191622
+2023,Government Impersonation,14190.0,AI-susceptible,post-shock,394050518.0,27769.59252995067
+2024,Government Impersonation,17367.0,AI-susceptible,post-shock,405624084.0,23356.02487476248
+2025,Government Impersonation,32424.0,AI-susceptible,post-shock,797943193.0,24609.646959042686
+2020,Harassment/Stalking,,Ambiguous,pre-shock,,
+2021,Harassment/Stalking,,Ambiguous,pre-shock,,
+2022,Harassment/Stalking,11779.0,Ambiguous,pre-shock,5621402.0,477.2393242210714
+2023,Harassment/Stalking,9587.0,Ambiguous,post-shock,9677332.0,1009.4223427558152
+2024,Harassment/Stalking,11672.0,Ambiguous,post-shock,10611223.0,909.1178032899246
+2025,Harassment/Stalking,21557.0,Ambiguous,post-shock,27707167.0,1285.2979078721528
+2020,Identity Theft,43330.0,Ambiguous,pre-shock,219484699.0,5065.4211631663975
+2021,Identity Theft,51629.0,Ambiguous,pre-shock,278267918.0,5389.759979856282
+2022,Identity Theft,27922.0,Ambiguous,pre-shock,189205793.0,6776.22638063176
+2023,Identity Theft,19778.0,Ambiguous,post-shock,126203809.0,6381.0197694407925
+2024,Identity Theft,21403.0,Ambiguous,post-shock,174354745.0,8146.275989347288
+2025,Identity Theft,31675.0,Ambiguous,post-shock,185832657.0,5866.855785319653
+2020,Investment,8788.0,AI-susceptible,pre-shock,336469000.0,38287.32362312244
+2021,Investment,20561.0,AI-susceptible,pre-shock,1455943193.0,70810.91352560674
+2022,Investment,30529.0,AI-susceptible,pre-shock,3311742206.0,108478.56811556226
+2023,Investment,39570.0,AI-susceptible,post-shock,4570275683.0,115498.50096032348
+2024,Investment,47919.0,AI-susceptible,post-shock,6570639864.0,137119.7200275465
+2025,Investment,72984.0,AI-susceptible,post-shock,8648617756.0,118500.18847966677
+2020,IPR/Copyright/Counterfeit,4213.0,Ambiguous,pre-shock,5910617.0,1402.94730595775
+2021,IPR/Copyright/Counterfeit,4270.0,Ambiguous,pre-shock,16365011.0,3832.5552693208433
+2022,IPR/Copyright/Counterfeit,2183.0,Ambiguous,pre-shock,4591177.0,2103.150251946862
+2023,IPR/Copyright/Counterfeit,1498.0,Ambiguous,post-shock,7555329.0,5043.610814419226
+2024,IPR/Copyright/Counterfeit,1583.0,Ambiguous,post-shock,8715512.0,5505.692987997473
+2025,IPR/Copyright/Counterfeit,2386.0,Ambiguous,post-shock,26667006.0,11176.44844928751
+2020,Lottery/Sweepstakes,8501.0,AI-neutral,pre-shock,61111319.0,7188.721209269498
+2021,Lottery/Sweepstakes,5991.0,AI-neutral,pre-shock,71289089.0,11899.36387915206
+2022,Lottery/Sweepstakes,5650.0,AI-neutral,pre-shock,83602376.0,14796.880707964601
+2023,Lottery/Sweepstakes,4168.0,AI-neutral,post-shock,94502836.0,22673.425143953933
+2024,Lottery/Sweepstakes,3690.0,AI-neutral,post-shock,102212250.0,27699.79674796748
+2025,Lottery/Sweepstakes,5623.0,AI-neutral,post-shock,194147851.0,34527.44993775565
+2020,Malware,1423.0,AI-neutral,pre-shock,6904054.0,4851.75966268447
+2021,Malware,810.0,AI-neutral,pre-shock,5596889.0,6909.739506172839
+2022,Malware,762.0,AI-neutral,pre-shock,9326482.0,12239.477690288713
+2023,Malware,659.0,AI-neutral,post-shock,1213317.0,1841.1487101669195
+2024,Malware,441.0,AI-neutral,post-shock,1365945.0,3097.3809523809523
+2025,Malware,893.0,AI-neutral,post-shock,19370572.0,21691.56998880179
+2020,Non-Payment/Non-Delivery,108869.0,AI-neutral,pre-shock,265011249.0,2434.2213945200197
+2021,Non-Payment/Non-Delivery,82478.0,AI-neutral,pre-shock,337493071.0,4091.9162807051575
+2022,Non-Payment/Non-Delivery,51679.0,AI-neutral,pre-shock,281770073.0,5452.312796300238
+2023,Non-Payment/Non-Delivery,50523.0,AI-neutral,post-shock,309648416.0,6128.860439799695
+2024,Non-Payment/Non-Delivery,49572.0,AI-neutral,post-shock,785436888.0,15844.365528927621
+2025,Non-Payment/Non-Delivery,56478.0,AI-neutral,post-shock,503373587.0,8912.737472998335
+2020,Other,10372.0,Ambiguous,pre-shock,101523082.0,9788.187620516775
+2021,Other,12346.0,Ambiguous,pre-shock,75837524.0,6142.679734326907
+2022,Other,9966.0,Ambiguous,pre-shock,117686789.0,11808.828918322295
+2023,Other,8808.0,Ambiguous,post-shock,240053059.0,27253.98035876476
+2024,Other,12318.0,Ambiguous,post-shock,280278325.0,22753.557801591167
+2025,Other,20031.0,Ambiguous,post-shock,512146819.0,25567.710997953174
+2020,Overpayment,10988.0,Ambiguous,pre-shock,51039922.0,4645.060247542774
+2021,Overpayment,6108.0,Ambiguous,pre-shock,33407671.0,5469.494269810085
+2022,Overpayment,6183.0,Ambiguous,pre-shock,38335772.0,6200.189551997412
+2023,Overpayment,4144.0,Ambiguous,post-shock,27955195.0,6745.944739382239
+2024,Overpayment,2705.0,Ambiguous,post-shock,21452521.0,7930.69168207024
+2025,Overpayment,2194.0,Ambiguous,post-shock,22898075.0,10436.679580674567
+2020,Personal Data Breach,45330.0,Ambiguous,pre-shock,194473055.0,4290.162254577543
+2021,Personal Data Breach,51829.0,Ambiguous,pre-shock,517021289.0,9975.521213992166
+2022,Personal Data Breach,58859.0,Ambiguous,pre-shock,742438136.0,12613.8421651744
+2023,Personal Data Breach,55851.0,Ambiguous,post-shock,744219879.0,13325.094966965677
+2024,Personal Data Breach,64882.0,Ambiguous,post-shock,1453296303.0,22399.067584229833
+2025,Personal Data Breach,67456.0,Ambiguous,post-shock,1314923988.0,19493.061966318786
+2020,Phishing/Spoofing,269560.0,AI-susceptible,pre-shock,270754803.0,1004.432419498442
+2021,Phishing/Spoofing,342494.0,AI-susceptible,pre-shock,126383513.0,369.0094220628683
+2022,Phishing/Spoofing,321136.0,AI-susceptible,pre-shock,160015411.0,498.2792679736934
+2023,Phishing/Spoofing,298878.0,AI-susceptible,post-shock,18728550.0,62.662859093007846
+2024,Phishing/Spoofing,193407.0,AI-susceptible,post-shock,70013036.0,361.9984592077846
+2025,Phishing/Spoofing,191561.0,AI-susceptible,post-shock,215843126.0,1126.759235961391
+2020,Ransomware,2474.0,AI-neutral,pre-shock,29157405.0,11785.531527890056
+2021,Ransomware,3729.0,AI-neutral,pre-shock,49207908.0,13196.006436041835
+2022,Ransomware,2385.0,AI-neutral,pre-shock,34353237.0,14403.872955974843
+2023,Ransomware,2825.0,AI-neutral,post-shock,59641384.0,21111.994336283187
+2024,Ransomware,3156.0,AI-neutral,post-shock,12473156.0,3952.2040557667933
+2025,Ransomware,3611.0,AI-neutral,post-shock,32320105.0,8950.458321794516
+2020,Real Estate,13638.0,AI-neutral,pre-shock,213196082.0,15632.503446253117
+2021,Real Estate,11578.0,AI-neutral,pre-shock,350328166.0,30258.089998272586
+2022,Real Estate,11727.0,AI-neutral,pre-shock,396932821.0,33847.77189392001
+2023,Real Estate,9521.0,AI-neutral,post-shock,145243348.0,15255.051780275182
+2024,Real Estate,9359.0,AI-neutral,post-shock,173586820.0,18547.582006624638
+2025,Real Estate,12368.0,AI-neutral,post-shock,275110419.0,22243.72728007762
+2020,SIM Swap,,Ambiguous,pre-shock,,
+2021,SIM Swap,,Ambiguous,pre-shock,,
+2022,SIM Swap,2026.0,Ambiguous,pre-shock,72652571.0,35860.10414610069
+2023,SIM Swap,1075.0,Ambiguous,post-shock,48798103.0,45393.584186046515
+2024,SIM Swap,982.0,Ambiguous,post-shock,25983946.0,26460.23014256619
+2025,SIM Swap,971.0,Ambiguous,post-shock,17366758.0,17885.435633367662
+2020,Tech/Customer Support,15421.0,AI-susceptible,pre-shock,146477709.0,9498.58692691784
+2021,Tech/Customer Support,23903.0,AI-susceptible,pre-shock,347657432.0,14544.51039618458
+2022,Tech/Customer Support,32538.0,AI-susceptible,pre-shock,806551993.0,24788.001505931526
+2023,Tech/Customer Support,37560.0,AI-susceptible,post-shock,924512658.0,24614.28801916933
+2024,Tech/Customer Support,36002.0,AI-susceptible,post-shock,1464755976.0,40685.40569968335
+2025,Tech/Customer Support,47794.0,AI-susceptible,post-shock,2134675818.0,44664.096288237015
+2020,Threats of Violence,,Ambiguous,pre-shock,,
+2021,Threats of Violence,,Ambiguous,pre-shock,,
+2022,Threats of Violence,2224.0,Ambiguous,pre-shock,4972099.0,2235.656025179856
+2023,Threats of Violence,1697.0,Ambiguous,post-shock,13531178.0,7973.58750736594
+2024,Threats of Violence,1360.0,Ambiguous,post-shock,1842186.0,1354.5485294117648
+2025,Threats of Violence,4826.0,Ambiguous,post-shock,9509532.0,1970.4790716949856
+2020,Charity,,Ambiguous,pre-shock,,
+2021,Charity,,Ambiguous,pre-shock,,
+2022,Charity,,Ambiguous,pre-shock,,
+2023,Charity,,Ambiguous,post-shock,,
+2024,Charity,,Ambiguous,post-shock,,
+2025,Charity,662.0,Ambiguous,post-shock,7907609.0,11945.028700906345
