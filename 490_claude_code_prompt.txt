@@ -1,1 +1,5 @@
 For the attached files, fix any bugs / functional errors and reformat code structure for increased visibility. Do not change functionality of the code and make sure to not hallucinate metrics. 
+
+For the new implementations:
+
+"Properly debug and restructure the code for visibility. Do not make major changes to the intended functionality of the validation."
